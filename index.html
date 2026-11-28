@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#07070c">
   <meta name="description" content="Yassine El Fannaoui — web developer & AI agent developer. Professional websites, web games, apps, chatbots, and AI agents for CRM, email, WhatsApp and reservations.">
   <title>Yassine El Fannaoui | Web Developer & AI Agent Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -522,6 +523,89 @@ main, .nav, footer { position: relative; z-index: 2; }
 
 .chat-typing[hidden] { display: none !important; }
 
+
+/* ============================================================
+   MOBILE / TOUCH IMPROVEMENTS
+   ============================================================ */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body { overflow-x: hidden; }
+body.chat-open { overflow: hidden; touch-action: none; }
+body.chat-open .chat-panel { touch-action: auto; }
+
+/* inputs must be >=16px or iOS Safari zooms the page on focus */
+.chat-panel-input input { font-size: 16px; }
+.chat-msg-bubble { overflow-wrap: anywhere; white-space: pre-wrap; }
+.chat-panel-body { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.chat-widget {
+  right: max(clamp(16px, 3vw, 28px), env(safe-area-inset-right));
+  bottom: max(clamp(16px, 3vw, 28px), env(safe-area-inset-bottom));
+}
+.contact-link span { overflow-wrap: anywhere; }
+
+/* no sticky hover states on touch screens */
+@media (hover: none) {
+  .glass:hover { transform: none; box-shadow: none; border-color: var(--border); }
+  .glass:hover::after { opacity: 0; }
+  .about-card:hover .about-image img { transform: none; }
+  .agent-card:hover .agent-icon { transform: none; }
+  .btn:hover, .btn-primary:hover, .btn-ghost:hover { transform: none; }
+  .chat-bubble:hover { transform: none; }
+}
+
+@media (max-width: 900px) {
+  /* backdrop-filter on the nav trapped the fixed drawer inside the nav bar: drop it on mobile */
+  .nav, .nav.scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(7,7,12,0.94); padding-top: calc(14px + env(safe-area-inset-top)); }
+  .nav-links { height: 100vh; height: 100dvh; padding-top: calc(40px + env(safe-area-inset-top)); }
+  .nav-link { font-size: 1.15rem; padding: 8px 2px; }
+  .nav-toggle { width: 44px; height: 44px; }
+  .scroll-indicator { display: none; }
+  .hero { min-height: auto; padding-bottom: 60px; }
+}
+
+@media (max-width: 640px) {
+  .section { padding-top: 64px; padding-bottom: 64px; }
+  .hero { padding-top: calc(104px + env(safe-area-inset-top)); gap: 16px; }
+  .hero-visual { height: 220px; }
+  .hero-title .line { font-size: clamp(2rem, 9.5vw, 2.6rem); }
+  .hero-desc { font-size: 0.97rem; }
+  .hero-actions { flex-direction: column; margin-bottom: 32px; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+  .about-card-body { padding: 22px 22px 26px; }
+  .about-card h3 { font-size: 1.25rem; }
+  .agent-card { padding: 26px 22px; }
+  .contact-link { width: 100%; padding: 14px 18px; }
+  .footer { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+
+  /* chat becomes a full-screen sheet on phones */
+  .chat-panel {
+    position: fixed; left: 0; right: 0; top: 0; bottom: 0;
+    width: 100%; height: 100vh; height: 100dvh;
+    border-radius: 0; border: none;
+    transform-origin: bottom center;
+    transform: translateY(24px);
+    background: rgba(10,11,19,0.98);
+  }
+  .chat-panel.open { transform: translateY(0); }
+  .chat-panel-header { padding: calc(14px + env(safe-area-inset-top)) 16px 14px; }
+  .chat-panel-close { width: 40px; height: 40px; }
+  .chat-panel-body { padding: 16px 14px 8px; }
+  .chat-msg-bubble { max-width: 88%; font-size: 0.95rem; }
+  .chat-panel-input { padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+  .chat-panel-input input { padding: 12px 16px; }
+  .chat-send-btn { width: 44px; height: 44px; }
+  .chat-bubble { width: 58px; height: 58px; }
+  .chat-bubble.open { display: none; }
+}
+@media (max-width: 480px) {
+  .chat-panel { width: 100%; height: 100vh; height: 100dvh; right: 0; }
+}
+
+@media (max-width: 900px) {
+  .nav-links { z-index: 2; }
+  .nav-toggle { position: relative; z-index: 3; }
+  .nav-logo { position: relative; z-index: 3; }
+}
+
 </style>
 </head>
 <body>
@@ -691,7 +775,7 @@ main, .nav, footer { position: relative; z-index: 2; }
         <span></span><span></span><span></span>
       </div>
       <form class="chat-panel-input" id="chatForm">
-        <input type="text" id="chatInput" placeholder="Type your message…" autocomplete="off" required>
+        <input type="text" id="chatInput" placeholder="Type your message…" autocomplete="off" autocapitalize="sentences" enterkeyhint="send" required>
         <button type="submit" class="chat-send-btn" aria-label="Send message">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
         </button>
@@ -727,6 +811,13 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   window.addEventListener('resize', function () {
     if (window.innerWidth > 900) closeMobileNav();
+  });
+
+  // tap outside the open drawer closes it
+  document.addEventListener('click', function (e) {
+    if (!navLinksList || !navLinksList.classList.contains('open')) return;
+    if (navLinksList.contains(e.target) || (navToggle && navToggle.contains(e.target))) return;
+    closeMobileNav();
   });
 
   /* ---------------- NAV: scrolled state + scrollspy ---------------- */
@@ -963,13 +1054,39 @@ document.addEventListener('DOMContentLoaded', function () {
   var chatBody = document.getElementById('chatBody');
   var chatTyping = document.getElementById('chatTyping');
 
+  /* ---- Mobile: keep the chat sized to the visible area (keyboard-safe on iPhone) ---- */
+  var vv = window.visualViewport;
+  var mobileMQ = window.matchMedia('(max-width: 640px)');
+  function fitChatToViewport() {
+    if (!chatPanel) return;
+    if (!mobileMQ.matches || !chatPanel.classList.contains('open')) {
+      chatPanel.style.height = '';
+      chatPanel.style.top = '';
+      chatPanel.style.bottom = '';
+      return;
+    }
+    chatPanel.style.height = (vv ? vv.height : window.innerHeight) + 'px';
+    chatPanel.style.top = (vv ? vv.offsetTop : 0) + 'px';
+    chatPanel.style.bottom = 'auto';
+    if (chatBody) chatBody.scrollTop = chatBody.scrollHeight;
+  }
+  if (vv) {
+    vv.addEventListener('resize', fitChatToViewport);
+    vv.addEventListener('scroll', fitChatToViewport);
+  }
+  window.addEventListener('resize', fitChatToViewport);
+  window.addEventListener('orientationchange', fitChatToViewport);
+
   function openChat() {
     if (!chatPanel || !chatBubble) return;
     chatPanel.classList.add('open');
     chatBubble.classList.add('open');
     chatPanel.setAttribute('aria-hidden', 'false');
     chatBubble.setAttribute('aria-expanded', 'true');
-    if (chatInputEl) setTimeout(function () { chatInputEl.focus(); }, 300);
+    if (mobileMQ.matches) document.body.classList.add('chat-open');
+    fitChatToViewport();
+    // only auto-focus on desktop: on phones it would pop the keyboard open immediately
+    if (chatInputEl && window.matchMedia('(hover: hover)').matches) setTimeout(function () { chatInputEl.focus(); }, 300);
   }
   function closeChat() {
     if (!chatPanel || !chatBubble) return;
@@ -977,6 +1094,9 @@ document.addEventListener('DOMContentLoaded', function () {
     chatBubble.classList.remove('open');
     chatPanel.setAttribute('aria-hidden', 'true');
     chatBubble.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('chat-open');
+    if (chatInputEl) chatInputEl.blur();
+    fitChatToViewport();
   }
   if (chatBubble) {
     chatBubble.addEventListener('click', function () {
