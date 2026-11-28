@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yassine El Fannaoui — web developer & AI agent developer. Professional websites, web games, apps, chatbots, and AI agents for CRM, email, WhatsApp and reservations.">
+  <title>Yassine El Fannaoui | Web Developer & AI Agent Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>YE<span class="logo-bracket">/&gt;</span></a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">What I Do</a></li>
+      <li><a href="#web" class="nav-link">Web Dev</a></li>
+      <li><a href="#agents" class="nav-link">AI Agents</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-badge reveal-up"><span class="badge-dot"></span>Available for freelance projects</p>
+        <h1 class="hero-title">
+          <span class="line reveal-up" style="--delay:0.1s">Hi, I'm</span>
+          <span class="line name-gradient reveal-up" style="--delay:0.2s">Yassine El Fannaoui</span>
+        </h1>
+        <p class="hero-sub reveal-up" style="--delay:0.35s"><span class="highlight">Web Developer</span> &amp; <span class="highlight">AI Agent Developer</span></p>
+        <p class="hero-desc reveal-up" style="--delay:0.5s">I create <strong>professional websites</strong>, <strong>web games</strong> and <strong>apps</strong>, and build <strong>AI chatbots</strong> and <strong>agents</strong> that automate your <strong>CRM</strong>, <strong>emails</strong>, <strong>WhatsApp</strong> and <strong>reservations</strong> — so your business runs faster while you focus on growing it.</p>
+        <div class="hero-actions reveal-up" style="--delay:0.65s">
+          <a href="#agents" class="btn btn-primary magnetic"><span>Explore AI Agents</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get In Touch</a>
+        </div>
+        <div class="hero-stats reveal-up" style="--delay:0.8s">
+          <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Core Services</span></div><div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">AI Solutions</span></div><div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-count="24">0</span><span class="stat-label">/7 Availability</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal-scale" style="--delay:0.4s">
+        <div class="visual-ring ring-1"></div><div class="visual-ring ring-2"></div><div class="visual-ring ring-3"></div>
+        <div class="visual-core"><div class="core-inner"><span class="core-icon">&lt;/&gt;</span><span class="core-text">Builder</span></div></div>
+      </div>
+      <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Professional Websites</span><span>Web Games</span><span>Web Apps</span><span>AI Chatbots</span><span>CRM Automation</span><span>Email Assistant</span><span>WhatsApp Assistant</span><span>Reservation Assistant</span><span>n8n Workflows</span><span>Professional Websites</span><span>Web Games</span><span>Web Apps</span><span>AI Chatbots</span><span>CRM Automation</span><span>Email Assistant</span><span>WhatsApp Assistant</span><span>Reservation Assistant</span><span>n8n Workflows</span></div></div>
+
+    <section id="about" class="section about">
+      <div class="section-header reveal-up">
+        <span class="section-tag">01 — What I Do</span>
+        <h2 class="section-title">Two services. <span class="grad">One goal:</span> grow your business.</h2>
+        <p class="section-intro">I build professional websites, web games and apps, then automate the work behind them with AI chatbots and agents that run around the clock.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal-left">
+          <div class="about-image"><img src="Webdevelopement.jpg" alt="Web development: code on a monitor" loading="lazy"></div>
+          <div class="about-card-body"><span class="about-kicker">Service 01</span><h3>Web Development</h3><p>I design and code <strong>professional websites</strong>, <strong>web games</strong> and <strong>web apps</strong> with HTML, CSS and JavaScript — fast, responsive, animated, and made to give your brand a great first impression.</p></div>
+        </div>
+        <div class="about-card glass reveal-right">
+          <div class="about-image"><img src="Aiagent.jpg" alt="AI agent development: AI assistant working with data" loading="lazy"></div>
+          <div class="about-card-body"><span class="about-kicker">Service 02</span><h3>AI Agent Development</h3><p>I build <strong>chatbots</strong> and <strong>AI agents</strong> that automate real work: managing your CRM, answering emails and WhatsApp messages, and handling reservations for you.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="web" class="section agents web">
+      <div class="section-header reveal-up">
+        <span class="section-tag">02 — Web Development</span>
+        <h2 class="section-title">Websites, games <span class="grad">&amp; apps</span></h2>
+        <p class="section-intro">Everything that runs in the browser, designed and coded from scratch — no templates.</p>
+      </div>
+      <div class="agents-grid"><article class="agent-card glass reveal-up" style="--delay:0.0s"><span class="agent-num">01</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg></div><h3>Professional Websites</h3><p>Business and portfolio websites that are fast, responsive and designed to build trust from the first second.</p></article><article class="agent-card glass reveal-up" style="--delay:0.1s"><span class="agent-num">02</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h7v6H4zM15 14h5v6h-5z"/></svg></div><h3>Landing Pages</h3><p>High-converting one-page sites for an offer, a launch or a service — clear message, strong call to action.</p></article><article class="agent-card glass reveal-up" style="--delay:0.2s"><span class="agent-num">03</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3>Web Games</h3><p>Playable browser games with HTML, CSS and JavaScript — arcade, puzzle and quiz games that run on any device.</p></article><article class="agent-card glass reveal-up" style="--delay:0.0s"><span class="agent-num">04</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Web Apps</h3><p>Interactive tools and dashboards: booking systems, calculators, trackers and custom apps for your workflow.</p></article><article class="agent-card glass reveal-up" style="--delay:0.1s"><span class="agent-num">05</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 7H6"/></svg></div><h3>Online Stores</h3><p>E-commerce sites with product pages, cart and checkout flow, built to turn visitors into customers.</p></article><article class="agent-card glass reveal-up" style="--delay:0.2s"><span class="agent-num">06</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Mobile-Ready Apps</h3><p>Installable apps (PWA) that open from the home screen and feel like native apps, on phone and desktop.</p></article></div>
+    </section>
+
+    <section id="agents" class="section agents">
+      <div class="section-header reveal-up">
+        <span class="section-tag">03 — AI Agents</span>
+        <h2 class="section-title">Agents that <span class="grad">work for you</span></h2>
+        <p class="section-intro">Intelligent assistants connected to the tools you already use.</p>
+      </div>
+      <div class="agents-grid"><article class="agent-card glass reveal-up" style="--delay:0.0s"><span class="agent-num">01</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></div><h3>AI Chatbots</h3><p>Smart chatbots for your website that answer questions 24/7, qualify leads and guide visitors to book or buy.</p></article><article class="agent-card glass reveal-up" style="--delay:0.1s"><span class="agent-num">02</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>CRM Automation Agent</h3><p>An agent that updates your CRM, logs every lead, follows up automatically and never lets a contact slip through.</p></article><article class="agent-card glass reveal-up" style="--delay:0.2s"><span class="agent-num">03</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></div><h3>Email Assistant</h3><p>Reads, sorts and replies to emails for you — drafts answers in your tone and sends follow-ups on time.</p></article><article class="agent-card glass reveal-up" style="--delay:0.1s"><span class="agent-num">04</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>WhatsApp Assistant</h3><p>Replies to customers on WhatsApp instantly, answers FAQs, collects details and hands over to you when needed.</p></article><article class="agent-card glass reveal-up" style="--delay:0.2s"><span class="agent-num">05</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></svg></div><h3>Reservation Assistant</h3><p>Checks your calendar, books appointments and reservations, and sends confirmations and reminders by itself.</p></article><article class="agent-card glass reveal-up" style="--delay:0.3s"><span class="agent-num">06</span><div class="agent-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Custom Automation</h3><p>Any repetitive task connected with n8n and AI — Google Sheets, Gmail, Calendar and more — running on autopilot.</p></article></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-wrapper glass reveal-up">
+        <div class="contact-glow"></div>
+        <div class="section-header">
+          <span class="section-tag">04 — Contact</span>
+          <h2 class="section-title">Let's Build Something</h2>
+          <p class="contact-desc">
+            Need a website, a web game, an app, a chatbot, or an AI agent for your CRM, emails, WhatsApp or reservations? Let’s talk.
+          </p>
+        </div>
+        <div class="contact-direct contact-direct-large">
+          <a href="mailto:yassineelfannaoui6@gmail.com" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            <span>yassineelfannaoui6@gmail.com</span>
+          </a>
+          <a href="tel:+212643198108" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>0643 19 81 08</span>
+          </a>
+          <a href="https://www.instagram.com/ysn_servvv/" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+            <span>@ysn_servvv</span>
+          </a>
+          <a href="https://www.upwork.com/freelancers/~" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Upwork — Yassine Elfannaoui</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <p>© 2026 <strong>Yassine El Fannaoui</strong> · Web Development &amp; AI Agents</p>
+      <div class="footer-social">
+        <a href="mailto:yassineelfannaoui6@gmail.com" class="footer-social-link" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+        </a>
+        <a href="tel:+212643198108" class="footer-social-link" aria-label="Phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/ysn_servvv/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+        </a>
+        <a href="https://www.upwork.com/freelancers/~" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Upwork">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links"><a href="#home">Home</a><a href="#about">What I Do</a><a href="#web">Web Dev</a><a href="#agents">AI Agents</a><a href="#contact">Contact</a></div>
+  </footer>
+
+  <!-- AI CHATBOT WIDGET -->
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-bubble" id="chatBubble" aria-label="Open chat" aria-expanded="false">
+      <svg class="chat-bubble-icon icon-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <svg class="chat-bubble-icon icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      <span class="chat-bubble-dot"></span>
+    </button>
+
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat with the assistant" aria-hidden="true">
+      <div class="chat-panel-header">
+        <div class="chat-panel-avatar">AI</div>
+        <div class="chat-panel-info">
+          <h3>Yassine’s Assistant</h3>
+          <span class="chat-panel-status"><span class="status-dot"></span> Online</span>
+        </div>
+        <button class="chat-panel-close" id="chatClose" aria-label="Close chat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="chat-panel-body" id="chatBody">
+        <div class="chat-msg chat-msg-bot">
+          <div class="chat-msg-bubble">Hi! I’m the AI assistant. Ask me about websites, chatbots or AI agents — or tell me about your project. 👋</div>
+        </div>
+      </div>
+      <div class="chat-typing" id="chatTyping" hidden>
+        <span></span><span></span><span></span>
+      </div>
+      <form class="chat-panel-input" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Type your message…" autocomplete="off" required>
+        <button type="submit" class="chat-send-btn" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
